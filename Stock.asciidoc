@@ -1,0 +1,17 @@
+# Accessing Stocks!
+The most basic functionality of stock_wrapper is the ability to obtain information about a company based off of their ticker symbol.
+
+## Getting Started
+The following import will allow you to access the Stock object. 
+
+> from stock_wrapper import Stock
+
+All data is contained within this single object and is obtained on object initiation. 
+
+*** 
+
+### The following code snippit will allow you to access the Stock Price, CEO name, and Headquarters location
+`Tesla = Stock("TSLA")`
+`price = Tesla.price`
+`ceo = Tesla.ceo`
+`hq = Tesla.address`
