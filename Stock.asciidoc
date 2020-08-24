@@ -25,6 +25,7 @@ hq = Tesla.address # 3500 Deer Creek Road
 
 ### The following data can also be retrieved by following the Stock("TICKER").[field] method.
 * price
+
 * open
 * close
 * high
