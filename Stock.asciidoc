@@ -12,9 +12,12 @@ All data is contained within this single object and is obtained on object initia
 
 what in the world
 
-### The following code snippit will allow you to access the Stock Price, CEO name, and Headquarters location* 
+### The following code snippit will allow you to access the Stock Price, CEO name, and Headquarters location
 
+[source,python]
+----
 Tesla = Stock("TSLA")
 price = Tesla.price
 ceo = Tesla.ceo
 hq = Tesla.address
+----
