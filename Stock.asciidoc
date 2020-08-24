@@ -17,4 +17,4 @@ what in the world
 Tesla = Stock("TSLA")
 price = Tesla.price
 ceo = Tesla.ceo
-hq = Tesla.address+
+hq = Tesla.address
