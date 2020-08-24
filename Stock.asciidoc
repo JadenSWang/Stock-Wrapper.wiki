@@ -17,7 +17,7 @@ what in the world
 [source,python]
 ----
 Tesla = Stock("TSLA")
-price = Tesla.price
-ceo = Tesla.ceo
-hq = Tesla.address
+price = Tesla.price # a lot
+ceo = Tesla.ceo # Elon Musk
+hq = Tesla.address # 3500 Deer Creek Road
 ----
