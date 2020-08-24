@@ -21,3 +21,26 @@ price = Tesla.price # a lot
 ceo = Tesla.ceo # Elon Musk
 hq = Tesla.address # 3500 Deer Creek Road
 ----
+
+
+### The following data can also be retrieved by following the Stock("TICKER").[field] method.
+* price
+* open
+* close
+* high
+* low
+* low_52_weeks
+* high_52_weeks
+* market_cap
+* shares_outstanding
+* volume
+* sector
+* industry
+* num_employees
+* hq_city
+* hq_state
+* hq_country
+* website
+* address
+* logo
+* description
