@@ -41,6 +41,7 @@ hq = Tesla.address # 3500 Deer Creek Road
 * hq_city
 * hq_state
 * hq_country
+* hq_zip
 * website
 * address
 * logo
